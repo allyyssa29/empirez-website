@@ -982,6 +982,10 @@ const collectibleData = {
         <li>Gold Xwing Lego</li>
         <li>Chrome Xwing Lego</li>
         <li>Jawa Lego</li>
+        <li>Tie Pilot Lego</li>
+        <li>Rebel Pilot Lego</li>
+        <li>Han Solo Lego</li>
+        <li>IG88 Lego</li>
       </ul>
 
       <img

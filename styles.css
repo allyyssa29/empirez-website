@@ -21,24 +21,26 @@ html {
 
 body {
   margin: 0;
-  background:
-    radial-gradient(circle at 70% 0, #21070a 0, transparent 28%),
-    var(--bg);
+  background: #070a15;
   color: var(--text);
   font-family: Rajdhani, Arial, sans-serif;
   font-size: 18px;
+  isolation: isolate;
 }
 
 body:before {
   content: "";
   position: fixed;
   inset: 0;
+  z-index: -1;
   pointer-events: none;
-  opacity: .15;
-  background-image:
-    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
-  background-size: 42px 42px;
+  background:
+    radial-gradient(circle at 23px 37px, #dfeaff 0.6px, transparent 1.6px) 0 0 / 179px 157px,
+    radial-gradient(circle at 67px 31px, #927dbb 0.5px, transparent 1.3px) 0 0 / 109px 131px,
+    radial-gradient(circle at 112px 83px, #9ab4dd 0.4px, transparent 1.2px) 0 0 / 151px 193px,
+    radial-gradient(ellipse at 70% 23%, rgba(81, 44, 121, .52), transparent 56%),
+    radial-gradient(ellipse at 27% 65%, rgba(23, 64, 119, .46), transparent 62%),
+    #070a15;
 }
 
 
@@ -55,10 +57,10 @@ body:before {
   align-items: center;
   justify-content: space-between;
   padding: 0 5vw;
-  background: rgba(22, 6, 8, .96);
+  background: rgba(9, 12, 25, .96);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid #5a1419;
-  box-shadow: 0 4px 25px rgba(224, 25, 36, .12);
+  border-bottom: 1px solid #303550;
+  box-shadow: 0 4px 25px rgba(43, 65, 115, .22);
 }
 
 .brand {
@@ -133,10 +135,10 @@ nav a:hover {
   position: absolute;
   width: 650px;
   height: 650px;
-  border: 1px solid #5c1117;
+  border: 1px solid #6d76af;
   border-radius: 50%;
   opacity: .25;
-  box-shadow: 0 0 100px #640c13;
+  box-shadow: 0 0 100px #3e4083;
   z-index: -1;
 }
 
